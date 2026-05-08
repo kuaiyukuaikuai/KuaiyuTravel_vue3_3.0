@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/mock/data.ts","./src/router/index.ts","./src/types/index.ts","./src/App.vue","./src/components/BottomNav.vue","./src/components/HelloWorld.vue","./src/views/AiAssistant.vue","./src/views/Departure.vue","./src/views/Discover.vue","./src/views/My.vue"],"version":"5.9.3"}
